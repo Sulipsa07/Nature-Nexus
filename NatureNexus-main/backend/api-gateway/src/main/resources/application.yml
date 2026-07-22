@@ -1,0 +1,57 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      server:
+        webflux:
+          routes:
+            - id: auth-service
+              uri: http://localhost:8081
+              predicates:
+                - Path=/api/auth/**
+              filters:
+                - JwtAuth
+
+            - id: community-service
+              uri: http://localhost:8082
+              predicates:
+                - Path=/api/community/**
+              filters:
+                - JwtAuth
+
+            - id: chat-service-rest
+              uri: http://localhost:8083
+              predicates:
+                - Path=/api/chat/**
+              filters:
+                - JwtAuth
+
+            - id: chat-service-websocket
+              uri: ws://localhost:8083
+              predicates:
+                - Path=/ws/**
+
+            - id: donation-webhook
+              uri: http://localhost:8084
+              predicates:
+                - Path=/api/donation/webhook
+              # No JwtAuth — Razorpay server-to-server calls have no Bearer token
+
+            - id: donation-service
+              uri: http://localhost:8084
+              predicates:
+                - Path=/api/donation/**
+              filters:
+                - JwtAuth
+
+jwt:
+  secret: NatureNexusSecretKey2026VeryLongSecretKeyForHMACSHA256MinLength
+
+logging:
+  level:
+    org.springframework.cloud.gateway: DEBUG
+    com.naturenexus.gateway: DEBUG

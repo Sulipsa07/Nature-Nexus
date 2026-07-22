@@ -1,0 +1,5 @@
+com\naturenexus\chat\ChatServiceApplication.class
+com\naturenexus\chat\repository\ChatMessageRepository.class
+com\naturenexus\chat\model\ChatMessage.class
+com\naturenexus\chat\controller\ChatController.class
+com\naturenexus\chat\config\WebSocketConfig.class

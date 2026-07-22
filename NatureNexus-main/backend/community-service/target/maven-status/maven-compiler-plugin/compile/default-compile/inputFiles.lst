@@ -1,0 +1,10 @@
+C:\Users\suraj\Desktop\nature-nexus\backend\community-service\src\main\java\com\naturenexus\community\CommunityServiceApplication.java
+C:\Users\suraj\Desktop\nature-nexus\backend\community-service\src\main\java\com\naturenexus\community\controller\CommunityController.java
+C:\Users\suraj\Desktop\nature-nexus\backend\community-service\src\main\java\com\naturenexus\community\model\Comment.java
+C:\Users\suraj\Desktop\nature-nexus\backend\community-service\src\main\java\com\naturenexus\community\model\Post.java
+C:\Users\suraj\Desktop\nature-nexus\backend\community-service\src\main\java\com\naturenexus\community\model\PostLike.java
+C:\Users\suraj\Desktop\nature-nexus\backend\community-service\src\main\java\com\naturenexus\community\repository\CommentRepository.java
+C:\Users\suraj\Desktop\nature-nexus\backend\community-service\src\main\java\com\naturenexus\community\repository\PostLikeRepository.java
+C:\Users\suraj\Desktop\nature-nexus\backend\community-service\src\main\java\com\naturenexus\community\repository\PostRepository.java
+C:\Users\suraj\Desktop\nature-nexus\backend\community-service\src\main\java\com\naturenexus\community\service\PostService.java
+C:\Users\suraj\Desktop\nature-nexus\backend\community-service\src\main\java\com\naturenexus\community\service\PostServiceImpl.java

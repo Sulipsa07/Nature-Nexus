@@ -1,0 +1,4 @@
+com\naturenexus\gateway\config\CorsConfig.class
+com\naturenexus\gateway\ApiGatewayApplication.class
+com\naturenexus\gateway\filter\JwtAuthGatewayFilterFactory.class
+com\naturenexus\gateway\filter\JwtAuthGatewayFilterFactory$Config.class

@@ -1,0 +1,5 @@
+com\naturenexus\donation\repository\DonationRepository.class
+com\naturenexus\donation\controller\DonationController.class
+com\naturenexus\donation\DonationServiceApplication.class
+com\naturenexus\donation\service\DonationService.class
+com\naturenexus\donation\model\Donation.class

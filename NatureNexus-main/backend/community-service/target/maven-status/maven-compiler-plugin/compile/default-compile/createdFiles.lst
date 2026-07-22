@@ -1,0 +1,10 @@
+com\naturenexus\community\model\Post.class
+com\naturenexus\community\repository\CommentRepository.class
+com\naturenexus\community\service\PostServiceImpl.class
+com\naturenexus\community\controller\CommunityController.class
+com\naturenexus\community\CommunityServiceApplication.class
+com\naturenexus\community\service\PostService.class
+com\naturenexus\community\model\PostLike.class
+com\naturenexus\community\model\Comment.class
+com\naturenexus\community\repository\PostRepository.class
+com\naturenexus\community\repository\PostLikeRepository.class
